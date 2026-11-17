@@ -23,7 +23,7 @@ Passionné et curieux, j’aime explorer de nouvelles technologies et mettre en 
 Mon objectif : progresser dans le système et les réseaux, le cloud et l’automatisation pour en faire mon métier et me préparer aux enjeux de demain.
 
 </div>
-<img class="portfolio-portrait" src="{{ '/assets/img/wordpress/2026/02/moi.png' | relative_url }}" alt="Portrait de Samuel Coquel" width="992" height="1056" decoding="async">
+<img class="portfolio-portrait" src="{{ '/assets/img/wordpress/2026/02/moi.webp' | relative_url }}" alt="Portrait de Samuel Coquel" width="992" height="1056" decoding="async">
 </section>
 
 <section class="portfolio-section" aria-labelledby="mes-comptences" markdown="1">

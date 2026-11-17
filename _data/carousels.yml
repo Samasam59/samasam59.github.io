@@ -2,26 +2,26 @@
 formation:
   label: Le lycée Gaston Berger
   images:
-    - src: /assets/img/wordpress/2026/01/logo-gb.png
+    - src: /assets/img/wordpress/2026/01/logo-gb.webp
       alt: Logo du lycée Gaston Berger
-    - src: /assets/img/wordpress/2026/01/GB-vu-den-haut.png
+    - src: /assets/img/wordpress/2026/01/GB-vu-den-haut.webp
       alt: Vue aérienne du lycée Gaston Berger
-    - src: /assets/img/wordpress/2026/01/CDI-GB.png
+    - src: /assets/img/wordpress/2026/01/CDI-GB.webp
       alt: Centre de documentation et d’information du lycée Gaston Berger
-    - src: /assets/img/wordpress/2026/01/Cour-GB-.png
+    - src: /assets/img/wordpress/2026/01/Cour-GB-.webp
       alt: Cour du lycée Gaston Berger
-    - src: /assets/img/wordpress/2026/01/Entree-GB.png
+    - src: /assets/img/wordpress/2026/01/Entree-GB.webp
       alt: Entrée du lycée Gaston Berger
 alternance:
   label: La Métropole Européenne de Lille
   images:
-    - src: /assets/img/wordpress/2026/03/biotope_2.jpg
+    - src: /assets/img/wordpress/2026/03/biotope_2.webp
       alt: Le Biotope, siège de la Métropole Européenne de Lille
-    - src: /assets/img/wordpress/2026/03/Biotope.jpg
+    - src: /assets/img/wordpress/2026/03/Biotope.webp
       alt: Autre vue du Biotope
-    - src: /assets/img/wordpress/2026/03/biotope_ronchin.jpg
+    - src: /assets/img/wordpress/2026/03/biotope_ronchin.webp
       alt: Site de la Métropole Européenne de Lille à Ronchin
-    - src: /assets/img/wordpress/2026/03/melmap.jpg
+    - src: /assets/img/wordpress/2026/03/melmap.webp
       alt: Carte du territoire de la Métropole Européenne de Lille
-    - src: /assets/img/wordpress/2026/03/logo-MEL.png
+    - src: /assets/img/wordpress/2026/03/logo-MEL.webp
       alt: Logo de la Métropole Européenne de Lille
