@@ -285,7 +285,7 @@ description: Le portfolio de Sam
 icon: chat-favicon.png
 apple_touch_icon: chat-favicon-192.png
 serve_og_meta: true
-og_image: /assets/img/chat-favicon-192.png
+og_image: /assets/img/og-image.png
 navbar_fixed: true
 footer_fixed: false
 max_width: 930px
