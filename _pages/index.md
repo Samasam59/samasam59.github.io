@@ -2,7 +2,7 @@
 layout: portfolio-home
 title: Accueil
 permalink: /
-subtitle: Samuel Coquel · BTS SIO SISR · Systèmes et réseaux
+subtitle: Samuel Coquel · Bachelor SRC · Cybersécurité & Cloud
 profile: false
 selected_papers: false
 social: false
@@ -17,10 +17,9 @@ latest_posts:
 
 ## À propos de moi
 
-Actuellement en BTS SIO SISR et en alternance à la Métropole Européenne de Lille, je me spécialise dans l’administration systèmes et réseaux.
+Actuellement en Bachelor SRC (Systèmes, Réseaux & Cloud) et en alternance à la Métropole Européenne de Lille, je me spécialise dans l’administration des systèmes informatiques ainsi que la cybersécurité.
 
-Passionné et curieux, j’aime explorer de nouvelles technologies et mettre en pratique lors de TP et/ou dans des labs.
-Mon objectif : progresser dans le système et les réseaux, le cloud et l’automatisation pour en faire mon métier et me préparer aux enjeux de demain.
+Passionné et curieux, j’aime explorer de nouvelles technologies et mettre en pratique dans des labs ou lors de nouveaux projets.
 
 </div>
 <img class="portfolio-portrait" src="{{ '/assets/img/wordpress/2026/02/moi.webp' | relative_url }}" alt="Portrait de Samuel Coquel" width="992" height="1056" decoding="async">
@@ -71,6 +70,23 @@ Mon objectif : progresser dans le système et les réseaux, le cloud et l’auto
 <section class="portfolio-section" aria-labelledby="mon-exprience" markdown="1">
 
 ## Mon expérience
+
+<div class="portfolio-experience" markdown="1">
+<div class="portfolio-experience__heading" markdown="1">
+
+### Apprenti Analyste en cyber défense
+
+**Depuis Septembre 2026 · Métropole Européenne de Lille**
+
+</div>
+<div class="portfolio-experience__body" markdown="1">
+
+- Prise en charge et analyse des alertes sur la plateforme SOC (Cortex XDR)
+- Surveillance de l'image numérique & veille sur les menaces (Cyber Threat Intelligence)
+- Gestion des vulnérabilités avec des scans OpenVAS
+
+</div>
+</div>
 
 <div class="portfolio-experience" markdown="1">
 <div class="portfolio-experience__heading" markdown="1">
