@@ -7,11 +7,12 @@ const originals = {
   formation: ["logo-gb.png", "GB-vu-den-haut.png", "CDI-GB.png", "Cour-GB-.png", "Entree-GB.png"],
   alternance: ["biotope_2.jpg", "Biotope.jpg", "biotope_ronchin.jpg", "melmap.jpg", "logo-MEL.png"],
 };
+const paths = { formation: "formation/bts-sio", alternance: "alternance" };
 const current = (page) => page.locator("swiper-container").evaluate((el) => el.swiper.realIndex);
 const running = (page) => page.locator("swiper-container").evaluate((el) => el.swiper.autoplay.running);
 
 async function open(page, name) {
-  await page.goto(`${baseURL}/${name}/`);
+  await page.goto(`${baseURL}/${paths[name]}/`);
   await page.waitForFunction(() => document.querySelector("swiper-container")?.swiper?.initialized);
 }
 
@@ -142,7 +143,7 @@ for (const name of Object.keys(originals)) {
   test(`${name}: fallback without JavaScript`, async ({ browser }) => {
     const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 320, height: 640 } });
     const page = await context.newPage();
-    await page.goto(`${baseURL}/${name}/`);
+    await page.goto(`${baseURL}/${paths[name]}/`);
     await expect(page.locator("swiper-slide").first()).toBeVisible();
     await expect(page.locator("swiper-slide").nth(1)).toBeHidden();
     await expect(page.locator("[data-slider-toggle]")).toHaveCount(0);
