@@ -22,7 +22,7 @@ Crédits photo (Wikimedia Commons, images redimensionnées) :
 
 ## À propos de ma formation en CFA
 
-Depuis septembre 2026, je prépare un Bachelor Systèmes, Réseaux et Cloud Computing (SRC), dans le cadre d’une formation en alternance à l’ESGI Lille (École Supérieure de Génie Informatique, réseau Skolae), dans le quartier d’Euralille.
+Depuis septembre 2026, je prépare un Bachelor Systèmes, Réseaux et Cloud Computing (SRC), dans le cadre d’une formation en alternance à l’ESGI Lille (École Supérieure de Génie Informatique, réseau Skolae), dans le quartier de Vauban à Lille.
 
 Cette formation, en complément de mon apprentissage, me permet d’approfondir mes compétences en administration systèmes et réseaux, en virtualisation et en cloud.
 
