@@ -5,13 +5,15 @@ const { test, expect } = require("@playwright/test");
 const baseURL = process.env.PREVIEW_URL || "http://127.0.0.1:4000";
 const originals = {
   formation: ["logo-gb.png", "GB-vu-den-haut.png", "CDI-GB.png", "Cour-GB-.png", "Entree-GB.png"],
+  bachelor: ["logo-esgi.webp", "facade-esgi-paris.webp", "rue-campus-lille.webp", "salle-serveur.webp"],
   alternance: ["biotope_2.jpg", "Biotope.jpg", "biotope_ronchin.jpg", "melmap.jpg", "logo-MEL.png"],
 };
+const paths = { formation: "formation/bts-sio", alternance: "alternance", bachelor: "formation/bachelor-src" };
 const current = (page) => page.locator("swiper-container").evaluate((el) => el.swiper.realIndex);
 const running = (page) => page.locator("swiper-container").evaluate((el) => el.swiper.autoplay.running);
 
 async function open(page, name) {
-  await page.goto(`${baseURL}/${name}/`);
+  await page.goto(`${baseURL}/${paths[name]}/`);
   await page.waitForFunction(() => document.querySelector("swiper-container")?.swiper?.initialized);
 }
 
@@ -38,9 +40,9 @@ for (const name of Object.keys(originals)) {
         const frame = page.locator("swiper-container");
         const initialSize = await frame.boundingBox();
         const dots = root.locator("[data-slider-slide]");
-        await expect(dots).toHaveCount(5);
+        await expect(dots).toHaveCount(originals[name].length);
 
-        for (let index = 0; index < 5; index++) {
+        for (let index = 0; index < originals[name].length; index++) {
           await dots.nth(index).click();
           await expect.poll(() => current(page)).toBe(index);
           await expect.poll(() => frame.evaluate((el) => el.swiper.animating)).toBe(false);
@@ -82,12 +84,13 @@ for (const name of Object.keys(originals)) {
     await page.mouse.move(0, 0);
     await expect.poll(() => running(page)).toBe(true);
 
-    await page.locator('[data-slider-slide="4"]').click();
+    const last = originals[name].length - 1;
+    await page.locator(`[data-slider-slide="${last}"]`).click();
     await page.mouse.move(0, 0);
-    await expect.poll(() => current(page)).toBe(4);
+    await expect.poll(() => current(page)).toBe(last);
     expect(await running(page)).toBe(false);
     await page.waitForTimeout(5500);
-    expect(await current(page)).toBe(4);
+    expect(await current(page)).toBe(last);
   });
 
   test(`${name}: keyboard and reduced motion`, async ({ page }) => {
@@ -100,11 +103,11 @@ for (const name of Object.keys(originals)) {
     const firstDot = page.locator('[data-slider-slide="0"]');
     await firstDot.focus();
     await page.keyboard.press("ArrowLeft");
-    await expect.poll(() => current(page)).toBe(4);
+    await expect.poll(() => current(page)).toBe(originals[name].length - 1);
     await page.keyboard.press("ArrowRight");
     await expect.poll(() => current(page)).toBe(0);
     await page.keyboard.press("End");
-    await expect.poll(() => current(page)).toBe(4);
+    await expect.poll(() => current(page)).toBe(originals[name].length - 1);
     await page.keyboard.press("Home");
     await expect.poll(() => current(page)).toBe(0);
     await page.keyboard.press("Tab");
@@ -142,7 +145,7 @@ for (const name of Object.keys(originals)) {
   test(`${name}: fallback without JavaScript`, async ({ browser }) => {
     const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 320, height: 640 } });
     const page = await context.newPage();
-    await page.goto(`${baseURL}/${name}/`);
+    await page.goto(`${baseURL}/${paths[name]}/`);
     await expect(page.locator("swiper-slide").first()).toBeVisible();
     await expect(page.locator("swiper-slide").nth(1)).toBeHidden();
     await expect(page.locator("[data-slider-toggle]")).toHaveCount(0);
@@ -151,7 +154,12 @@ for (const name of Object.keys(originals)) {
   });
 }
 
-test("slider assets stay scoped to the two pages", async ({ page }) => {
+test("bachelor: credits are visible below the carousel", async ({ page }) => {
+  await open(page, "bachelor");
+  await expect(page.locator(".portfolio-slider__credits")).toBeVisible();
+});
+
+test("slider assets stay scoped to the carousel pages", async ({ page }) => {
   for (const path of ["/", "/e5/"]) {
     await page.goto(`${baseURL}${path}`);
     await expect(page.locator('script[src*="swiper"], script[src*="portfolio-slider"], link[href*="portfolio-slider"]')).toHaveCount(0);

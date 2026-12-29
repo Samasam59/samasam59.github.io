@@ -15,11 +15,11 @@ portfolio_spacious: true
 
 ## Mon entreprise de formation
 
-En parallèle de ma formation, j’évolue à la Métropole Européenne de Lille (MEL) en tant qu’apprenti technicien Helpdesk, au sein de la Direction du Numérique (DNum).
+En parallèle de ma formation, j’évolue à la Métropole Européenne de Lille (MEL), au sein de la Direction du Numérique (DNum). Après deux ans comme apprenti technicien Helpdesk, j’y poursuis mon alternance depuis septembre 2026 comme apprenti analyste en cyber défense.
 
 La MEL est une collectivité territoriale regroupant 95 communes, intervenant dans de nombreux domaines tels que le développement durable, le numérique, la mobilité ou encore la voirie, au service des habitants et des agents du territoire.
 
-Au sein de la DNum, je participe au support informatique de niveau 1, à la gestion des demandes utilisateurs et à l’administration d’outils numériques, tout en contribuant à l’amélioration continue des services IT et à la qualité du support apporté aux agents.
+Au sein de la DNum, j’ai participé au support informatique de niveau 1, à la gestion des demandes utilisateurs et à l’administration d’outils numériques. Aujourd’hui, je contribue à la sécurité informatique des infrastructures informatiques.
 
 </div>
 
@@ -27,9 +27,45 @@ Au sein de la DNum, je participe au support informatique de niveau 1, à la gest
 
 </section>
 
-<section class="portfolio-section portfolio-section--ruled portfolio-missions" aria-labelledby="mes-domaines-dintervention" markdown="1">
+<section class="portfolio-section portfolio-section--ruled portfolio-missions" aria-labelledby="mes-postes-a-la-mel" markdown="1">
 
-## Mes domaines d’intervention
+## Mes postes à la MEL
+
+<div class="portfolio-missions__post" markdown="1">
+
+### Apprenti analyste en cyber défense
+
+**Poste actuel · depuis septembre 2026**
+
+<details markdown="1">
+<summary>SOC (Security Operations Center)</summary>
+
+Ma mission principale consiste à prendre en charge et à analyser les alertes de sécurité remontées sur la plateforme SOC.
+
+Elles peuvent porter sur des domaines variés comme par exemple le phishing, l'exécution de scripts ou encore les connexions suspectes.  
+
+J’ai également participé, de manière ponctuelle, à l’évolution de cette plateforme, par exemple en contribuant à l’amélioration de règles de détection.
+
+</details>
+
+<details markdown="1">
+<summary>Cyber Threat Intelligence</summary>
+
+Je traite les alertes vis à vis de l'utilisation de l’image numérique de la collectivité via des outils de Threat Intelligence.
+
+Cela porte sur l'utilisation du logo de la métropole sur internet, la mention des domaines de la MEL sur github (à des fins malveillantes parfois) ou encore les fuites d'identifiants sur le dark web.
+
+Je réalise aussi la veille sur les menaces et l'alimentation continue de notre base d'Indicateurs de compromission (IoC) afin de rester à jour et de les détecter dès qu'ils apparaissent au sein de notre infrastructure.
+
+</details>
+
+</div>
+
+<div class="portfolio-missions__post" markdown="1">
+
+### Apprenti technicien Helpdesk
+
+**Poste précédent · 2024-2026**
 
 <details markdown="1">
 <summary>Support de niveau 1</summary>
@@ -74,5 +110,7 @@ Cela inclut la réalisation de requêtes et scripts SQL afin de manipuler ou con
 Ces travaux m’ont permis de mieux comprendre le rôle des bases de données dans les outils métiers ainsi que l’importance de l’intégrité et de la cohérence des données.
 
 </details>
+
+</div>
 
 </section>
