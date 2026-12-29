@@ -194,3 +194,17 @@
     gap: 48px;
   }
 }
+
+.portfolio-missions__post + .portfolio-missions__post {
+  margin-top: 48px;
+}
+
+.portfolio-missions__post > p strong {
+  color: var(--global-text-color-light);
+  font-weight: 600;
+}
+
+.portfolio-missions details p {
+  text-align: justify;
+  hyphens: auto;
+}
