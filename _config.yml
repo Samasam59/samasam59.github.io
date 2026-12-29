@@ -281,11 +281,11 @@ third_party_libraries:
 theme: al_folio_core
 first_name: Sam
 last_name: ""
-description: Le portfolio de Sam
+description: "Portfolio de Samuel Coquel, alternant en Bachelor SRC à l’ESGI Lille : cybersécurité, cloud, systèmes et réseaux"
 icon: chat-favicon.png
 apple_touch_icon: chat-favicon-192.png
 serve_og_meta: true
-og_image: /assets/img/chat-favicon-192.png
+og_image: /assets/img/og-image.jpg
 navbar_fixed: true
 footer_fixed: false
 max_width: 930px

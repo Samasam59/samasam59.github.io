@@ -15,7 +15,6 @@ Thumbs.db
 /.codex/
 /.agents/
 /docs/
-init.sh
 /node_modules/
 AGENTS.md
 CLAUDE.md
