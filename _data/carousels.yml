@@ -25,3 +25,14 @@ alternance:
       alt: Carte du territoire de la Métropole Européenne de Lille
     - src: /assets/img/wordpress/2026/03/logo-MEL.webp
       alt: Logo de la Métropole Européenne de Lille
+bachelor:
+  label: L’ESGI Lille
+  images:
+    - src: /assets/img/esgi/logo-esgi.webp
+      alt: Logo de l’ESGI, École Supérieure de Génie Informatique
+    - src: /assets/img/esgi/facade-esgi-paris.webp
+      alt: Façade de l’ESGI à Paris, rue du Faubourg Saint-Antoine
+    - src: /assets/img/esgi/rue-campus-lille.webp
+      alt: Immeuble en briques de la rue Philippe-Laurent-Roland à Lille, voisin du campus
+    - src: /assets/img/esgi/salle-serveur.webp
+      alt: Baies de serveurs dans une salle informatique (image d’illustration)

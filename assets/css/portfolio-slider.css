@@ -62,6 +62,21 @@
   margin-top: 0.25rem;
 }
 
+/* Two classes: beats the page rule that caps every paragraph at 70ch. */
+.portfolio-slider .portfolio-slider__credits {
+  max-width: none;
+  margin: 0;
+  color: color-mix(in srgb, var(--global-text-color) 65%, transparent);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.portfolio-slider__credits a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .portfolio-slider__pagination button {
   display: grid;
   place-items: center;

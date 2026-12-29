@@ -1,6 +1,6 @@
 ---
 layout: portfolio
-title: BTS SIO | SISRs
+title: BTS SIO | SISR
 permalink: /formation/bts-sio/
 nav: false
 images:

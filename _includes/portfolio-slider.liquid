@@ -23,5 +23,8 @@
       </button>
     {% endfor %}
   </div>
+  {% if include.credits %}
+    <p class="portfolio-slider__credits">{{ include.credits }}</p>
+  {% endif %}
   <p class="portfolio-slider__status" aria-live="off" aria-atomic="true"></p>
 </section>
