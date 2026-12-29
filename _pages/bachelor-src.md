@@ -44,7 +44,6 @@ Cette formation, en complément de mon apprentissage, me permet d’approfondir 
 </div>
 <div markdown="1">
 
-Au programme de l’année :
 
 - Réseaux (préparation au CCNA)
 - Administration système avancée (Linux, Windows)

@@ -51,6 +51,7 @@ Passionné et curieux, j’aime explorer de nouvelles technologies et apprendre 
 - Infra As Code (Ansible, Terraform)
 - Git
 - ITSM (EasyVista, GLPI)
+- IA (Claude, ChatGPT, Copilot)
 
 </div>
 <div markdown="1">
